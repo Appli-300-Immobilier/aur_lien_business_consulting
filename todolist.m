@@ -1,7 +1,7 @@
-# To-Do List for �Aur�lien Business Consulting Website
+# To-Do List for éAurélien Business Consulting Website
 
 ## Project Overview
-- **Company Name:** �Aur�lien Business Consulting
+- **Company Name:** éAurélien Business Consulting
 - **Directory:** aur_lien_business_consulting
 - **Address/Contact:** 
   - " Douala, Cameroon
@@ -25,7 +25,7 @@
 ### 2. Configuration
 - [ ] Update package.json:
   - Name: aur-lien-business-consulting  - Version: 0.1.0- [ ] Update index.html:
-  - Title: �Aur�lien Business Consulting  - Meta description: ...
+  - Title: éAurélien Business Consulting  - Meta description: ...
 ### 3. Branding & Content
 - [ ] **Logo:** 
   - Source: Create a placeholder logo  - Action: Copy to src/assets/logo.png (or svg).
@@ -41,7 +41,7 @@ theme.extend.colors.primary to match the brand.
 
 ### 4. Content Integration
 - [ ] **Home Page (src/pages/public/Home.jsx):
-  - Replace the hero title with "�Aur�lien Business Consulting".
+  - Replace the hero title with "éAurélien Business Consulting".
   - Update the subtitle with: "".
   - Update "Featured Products" if specific images/products are provided (currently using mock data).
 - [ ] **About Page (src/pages/public/About.jsx):
